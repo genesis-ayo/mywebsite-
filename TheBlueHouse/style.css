@@ -1,0 +1,167 @@
+/* Make header a flex container */
+.header {
+    display: flex;
+    align-items:center;                     /* Vertical alignment*/
+    justify-content:space-between;         /* spreed items left-right*/
+    gap: 10px;
+    margin-top:5px;
+    padding: 10px 20px;
+    background-color:rgb(163, 162, 218);
+}
+/*Logo (LHS) */
+.logo img {
+    width:150px;                            /*adjust logo size*/
+    height: 150px;
+}
+.logo sty{
+    color: #480c96; 
+    font-family:'Courier New';
+    font-size:small;
+    font-weight:bold;
+    margin-left: 15px;
+}
+/* Tittle (center)*/
+.tittle a {
+    flex:1;                                  /* Take available space*/
+    text-align: center;                        /*center the tittle*/
+    font-weight:bold; 
+    font-size: x-large;
+    color: rgb(3, 3, 90);
+    margin: 0;
+}
+.tittle b { 
+    flex: 1;                                  /* Take available space*/
+    text-align: center;                        /*center the tittle*/
+    font-size:x-large; 
+    color: rgb(163, 2, 2); 
+    font-family: monospace;
+    margin: 0;
+}
+/* Navigation (RHS) */
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;                                   /* Space between menu items*/
+    margin: 0;                
+    padding: 0;             
+}
+.nav a {
+    text-decoration:none ;
+    color: #d11e1e;
+    font-weight: bold;
+}
+.nav a:hover{
+    color: #003366;
+}
+/*hidden on desktop*/
+.humburger {
+    display: none;          
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+/* Mobile View*/
+@media (max-width: 768px) {
+    .nav{
+        display: none;      /*hide menu by default*/
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 10px;
+    }
+    .nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .humburger span {
+        display: block;     /*show hamburger on mobile*/
+        width: 25px;
+        height: 3px;
+        background-color: #333;
+    }
+    .nav.show{
+        display:block;      /*show menu when toggled*/
+    }   
+}
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #acbdd3;
+    color: #222;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 20px;
+    background:linear-gradient( rgba(0, 40, 70, 0.8,), rgba(0, 40, 70, 0.8 ));
+    }
+    .hero h1 {
+        font-size: 2.8rem;
+        font-weight: bond;
+        margin-bottom: 20px;
+        color: rgb(3, 3, 90);
+    }
+     .hero a {
+        font-weight:normal;
+        font-style: italic;
+        margin: 0px;
+        color: rgb(185, 4, 4);
+    }
+    .hero h2 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+        color: #480c96;
+    }
+    .hero p {
+        font-size: 1.1rem;
+        max-width: 800px;
+        margin: 0 auto 30px;
+        line-height: 1.6;
+         color: rgb(163, 2, 2); 
+    }
+    .hero .bottons {
+        display: flex;
+        gap: 30px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero .bottons a {
+        text-decoration: none;
+        background: #00aaff;
+        color: rgb(127, 230, 9);
+        padding: 12px 25px;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: bold;
+        transition: background 0.3s ease;
+    }
+.section{
+    padding: 50px 20px;
+    text-align: center;
+}
+.services {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.service-card {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+footer{
+    background: #7dacf3;
+    color: blue;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
